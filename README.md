@@ -1,7 +1,7 @@
-VIRTU HACK SUBMISSION
+#Molecule Masher
+Submission for the Virtu Hack Hackathon
 
-This website was designed as a way for young learners to practice their fundamental chemistry as part of the "Virtu Hack" Hackathon. Below you be able to find both the game to practice with and some instructions on how to play. Make sure to check out the rules before diving in!
-Have fun!
+A browser-based game that utilizes simplified models of atoms and molecules to allow for students to engage with their chemistry fundamentals in new and engaging ways. This game has the player firing elements on a board, with the goal of forming the goal molecule.
 
 
 The main goal of the game is fairly simply to understand. After clicking start, you will be asked to form a number of a specific molecule. This can be done by firing orbs that represent some common elements. Shots will be put in place after hitting the ceiling or other elements, but will bounce off walls, so feel free to make some fun shots! Until you have formed the compound listed, any other combinations of elements will not result in a molecule forming.
