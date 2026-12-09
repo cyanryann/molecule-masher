@@ -12,13 +12,13 @@ The game will end if you fill the screen with no room to make new elements.
 
 The types of elements are as listed below:
 
-**C - Carbon**
+C - Carbon
 
-**H - Hydrogen**
+H - Hydrogen
 
-**O - Oxygen**
+O - Oxygen
 
-**N - Nitrogen**
+N - Nitrogen
 
 
 Before you shoot an orb, there will be an arrow indicator of the direction you are aiming in. This arrow has two purposes, as it'll both guide you and also match the color of the element you'll shoot next! You can refer to the colors above to see which element corresponds to which hue.
@@ -48,7 +48,7 @@ DISCLAIMER: The formation of compounds has been generalized for the sake of play
 
 ## How it works
 
-This website is entirely made from HTML, CSS, and JavaScript elements. The game itself uses the HTML **canvas** element to draw all the elements on the board and the elements firing. The internal JavaScript logic is used to dictate which tiles are occupied, when the molecules should dissolve, and so on. 
+This website's code is entirely made from HTML, CSS, and JavaScript elements. The game itself uses the HTML **canvas** element to draw all the elements on the board and the elements firing. The internal JavaScript logic is used to dictate which tiles are occupied, when the molecules should dissolve, and so on. 
 
 ## Running it locally
 
