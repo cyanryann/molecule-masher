@@ -1,4 +1,6 @@
 # Molecule Masher
+<img width="516" height="76" alt="image" src="https://github.com/user-attachments/assets/7544c1ce-c167-405c-a28f-6a6cc653df1b" />
+
 ### Submission for the Virtu Hack Hackathon
 
 A browser-based game that utilizes simplified models of atoms and molecules to allow for students to engage with their chemistry fundamentals in new and engaging ways. This game has the player firing elements on a board, with the goal of forming the goal molecule.
